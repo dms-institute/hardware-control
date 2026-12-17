@@ -3,6 +3,7 @@ name = "hwctl"
 version = "0.1.0"
 description = "DMSI Hardware Control: one model for any device as typed inputs and outputs"
 requires-python = ">=3.11"
+license = "Apache-2.0"
 dependencies = []
 
 [project.optional-dependencies]

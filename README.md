@@ -1,26 +1,25 @@
-# DMSI Hardware Control (`hwctl`)
+# DMSI Hardware Control
 
-Every device is a set of **inputs** (what it reports: sensors, telemetry) and
-**outputs** (what you can command: actuators, setpoints). Controllers read
-inputs and write outputs; adapters translate to a real protocol. A safety
-layer sits between them and always gets the last word.
+Open-source software for controlling hardware, from the DMS Institute.
 
-```
-controller ──commands──► SafetyGate ──► Device(adapter) ──► hardware / sim
-     ▲                                        │
-     └─────────────── inputs ◄────────────────┘
-```
+Each device is described the same way: **inputs** (what it reports, such as
+sensors and telemetry) and **outputs** (what you can command, such as motors
+and setpoints). Controllers, including AI agents, read inputs and send
+outputs through a safety layer that always gets the last word.
 
-- `hwctl.core`: `Channel`, `Device`, typed bounds, snapshot of inputs
-- `hwctl.safety`: arming, bounds clamping, command timeout failsafe, geofence
-- `hwctl.adapters.sim_drone`: simple quad sim to develop without hardware
-- `hwctl.adapters.mavlink`: ArduPilot/PX4 over MAVLink (`pip install .[mavlink]`)
+## Modules
 
-The first target is a drone; the same model fits a robot arm, EEG rig, or printer.
+| Folder | What it is |
+|---|---|
+| [`hwctl/`](hwctl/) | Core Python library: device I/O model, safety gate, simulated drone, MAVLink connector |
 
-```
-pip install -e .[dev] && pytest
-python -m hwctl.demo        # fly the sim: arm, climb, hold, land
-```
+Planned: a connector for cheap Wi-Fi toy drones, and AI control on top.
 
-Never fly real hardware with props on until the sim and bench tests pass.
+## Safety
+
+Test in the simulator first. Keep props off real hardware until bench tests
+pass, and fly only where it's legal and safe.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
