@@ -2,6 +2,8 @@
 
 Open-source software for controlling hardware, from the DMS Institute.
 
+New contributors: see [START_HERE.md](START_HERE.md).
+
 Each device is described the same way: **inputs** (what it reports, such as
 sensors and telemetry) and **outputs** (what you can command, such as motors
 and setpoints). Controllers, including AI agents, read inputs and send
