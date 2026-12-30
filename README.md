@@ -1,6 +1,6 @@
 # DMSI Hardware Control
 
-Open-source software for controlling hardware, from the DMS Institute.
+Open-source software for controlling hardware, from the [Dynamical Motif Systems Institute (DMSI)](https://dmsinstitute.org).
 
 New contributors: see [START_HERE.md](START_HERE.md).
 
