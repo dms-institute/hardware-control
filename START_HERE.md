@@ -32,4 +32,4 @@ Test in the simulator first, and keep props off real hardware until bench tests 
 
 ## Who to ask
 
-David (DMSI). Open an issue on DMSI Git for questions.
+David (DMSI). Ask in your pull request, or email contact@dmsinstitute.org.
